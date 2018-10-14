@@ -65,7 +65,7 @@ An optional medium-sized video can be uploaded, for tablets and smaller screens.
 
 ## Text Editor
 
-![](https://raw.githubusercontent.com/clickonmedia/screenshots/master/interactive-8.jpg)
+![](https://raw.githubusercontent.com/clickonmedia/screenshots/master/interactive-7.jpg)
 
 First, the section text styling can be selected. 
 
@@ -73,11 +73,11 @@ First, the section text styling can be selected.
 * **Large text** is simply a section with slightly larger text. These can be thought of as "lead" sections for the story.
 * **Normal** is quite self-explanatory, the main body section of the article
 
-![](https://raw.githubusercontent.com/clickonmedia/screenshots/master/interactive-9.jpg)
+![](https://raw.githubusercontent.com/clickonmedia/screenshots/master/interactive-8.jpg)
 
 Selectors for Title and Paragraph.
 
-![](https://raw.githubusercontent.com/clickonmedia/screenshots/master/interactive-10.jpg)
+![](https://raw.githubusercontent.com/clickonmedia/screenshots/master/interactive-9.jpg)
 
 These styles are not recommended for the first section, where "cover page" is the preferred styling.
 
@@ -91,7 +91,7 @@ These styles are not recommended for the first section, where "cover page" is th
 
 **Copy-pasting**
 
-![](https://raw.githubusercontent.com/clickonmedia/screenshots/master/interactive-11.jpg)
+![](https://raw.githubusercontent.com/clickonmedia/screenshots/master/interactive-10.jpg)
 
 When copy-pasting, please use "Paste as text", which removes all previous styling. This is useful to keep the visual look of interactive articles consistent. It will also reduce the amount of issues encountered when using the editor.
 
